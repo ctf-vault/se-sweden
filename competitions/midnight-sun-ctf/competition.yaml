@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: midnight-sun-ctf
+name: MidnightSun
+country: SE
+organizer:
+  name: HackingForSoju
+  website: null
+website: https://play.midnightsunctf.com/
+description: MidnightSun is a capture-the-flag competition organised by HackingForSoju. The archive contains 6 edition(s), from 2019 to 2026.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/246/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 751
+  url: https://ctftime.org/event/751/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 935
+  url: https://ctftime.org/event/935/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1139
+  url: https://ctftime.org/event/1139/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1474
+  url: https://ctftime.org/event/1474/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2247
+  url: https://ctftime.org/event/2247/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2773
+  url: https://ctftime.org/event/2773/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightSun
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

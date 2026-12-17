@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: sec-t-ctf
+name: SEC-T
+country: SE
+organizer:
+  name: HackingForSoju
+  website: null
+website: https://sect.ctf.rocks/
+description: SEC-T is a capture-the-flag competition organised by HackingForSoju. The archive contains 1 edition(s), from 2022 to 2022.
+metadata:
+  established_year: 2022
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/211/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1761
+  url: https://ctftime.org/event/1761/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SEC-T
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

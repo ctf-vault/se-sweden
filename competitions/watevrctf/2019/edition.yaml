@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: watevrctf-2019
+competition_id: watevrctf
+year: 2019
+name: watevr 2019
+status: completed
+verification: verified
+dates:
+  start: '2019-12-13'
+  end: '2019-12-15'
+statistics:
+  participant_count: 175
+  challenge_count: null
+references:
+- title: CTFtime event 893
+  url: https://ctftime.org/event/893/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/watevrCTF/2019
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

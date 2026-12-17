@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: undutmaning-ctf
+name: Undutmaning
+country: SE
+organizer:
+  name: Undutmaning
+  website: null
+website: https://undutmaning.se/
+description: Undutmaning is a capture-the-flag competition organised by Undutmaning. The archive contains 2 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/885/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2283
+  url: https://ctftime.org/event/2283/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2987
+  url: https://ctftime.org/event/2987/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Undutmaning
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

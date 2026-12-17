@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: security-fest-ctf
+edition_year: 2022
+division_id: null
+name: Main
+original_name: '2022'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2022-06-02'
+  end: '2022-06-03'
+statistics:
+  challenge_count: 13
+  participant_count: 30
+references:
+- title: CTFtime event 1669
+  url: https://ctftime.org/event/1669/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SecurityFest/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
