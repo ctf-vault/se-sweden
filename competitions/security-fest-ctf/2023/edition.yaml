@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: security-fest-ctf-2023
+competition_id: security-fest-ctf
+year: 2023
+name: Security Fest 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Security Fest 2023
+  url: https://ctftime.org/event/2005
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'

@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: midnight-sun-ctf-2023
+competition_id: midnight-sun-ctf
+year: 2023
+name: MidnightSun 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Midnight Sun CTF 2023 Finals
+  url: https://ctftime.org/event/1922
+  type: third_party_archive
+  accessed: '2026-12-19'
+- title: Midnight Sun CTF 2023 Quals
+  url: https://ctftime.org/event/1879
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'

@@ -302,6 +302,21 @@
       "editions": [
         {
           "divisions": [],
+          "name": "MidnightSun 2018",
+          "path": "competitions/midnight-sun-ctf/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/midnight-sun-ctf/2018/rounds/main"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
           "name": "MidnightSun 2019",
           "path": "competitions/midnight-sun-ctf/2019",
           "rounds": [
@@ -625,6 +640,21 @@
         },
         {
           "divisions": [],
+          "name": "MidnightSun 2023",
+          "path": "competitions/midnight-sun-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/midnight-sun-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
           "name": "MidnightSun 2024",
           "path": "competitions/midnight-sun-ctf/2024",
           "rounds": [
@@ -729,6 +759,21 @@
             }
           ],
           "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "MidnightSun 2025",
+          "path": "competitions/midnight-sun-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/midnight-sun-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
         },
         {
           "divisions": [],
@@ -1053,6 +1098,36 @@
       "editions": [
         {
           "divisions": [],
+          "name": "Security Fest 2016",
+          "path": "competitions/security-fest-ctf/2016",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/security-fest-ctf/2016/rounds/main"
+            }
+          ],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "Security Fest 2017",
+          "path": "competitions/security-fest-ctf/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/security-fest-ctf/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        },
+        {
+          "divisions": [],
           "name": "Security Fest 2018",
           "path": "competitions/security-fest-ctf/2018",
           "rounds": [
@@ -1101,6 +1176,21 @@
             }
           ],
           "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "Security Fest 2019",
+          "path": "competitions/security-fest-ctf/2019",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/security-fest-ctf/2019/rounds/main"
+            }
+          ],
+          "year": 2019
         },
         {
           "divisions": [],
@@ -1208,6 +1298,21 @@
             }
           ],
           "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "Security Fest 2023",
+          "path": "competitions/security-fest-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/security-fest-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
         }
       ],
       "id": "security-fest-ctf",
@@ -1216,6 +1321,21 @@
     },
     {
       "editions": [
+        {
+          "divisions": [],
+          "name": "Undutmaning 2023",
+          "path": "competitions/undutmaning-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/undutmaning-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
         {
           "divisions": [],
           "name": "Undutmaning 2024",
@@ -1301,6 +1421,21 @@
             }
           ],
           "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Undutmaning 2025",
+          "path": "competitions/undutmaning-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/undutmaning-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
         },
         {
           "divisions": [],
